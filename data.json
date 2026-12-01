@@ -8,6 +8,24 @@
   },
   "transaktioner": [
     {
+      "dato": "2026-11-24",
+      "antal_aktier": 10937,
+      "gns_kurs_gbp": 2804.2,
+      "beloeb_gbp_mio": 0.3,
+      "aktier_efter": 751139201,
+      "rns_id": "9900185",
+      "program": "FY27"
+    },
+    {
+      "dato": "2026-11-23",
+      "antal_aktier": 266178,
+      "gns_kurs_gbp": 2769.35,
+      "beloeb_gbp_mio": 7.4,
+      "aktier_efter": 751150138,
+      "rns_id": "9900185",
+      "program": "FY27"
+    },
+    {
       "dato": "2026-11-20",
       "antal_aktier": 198916,
       "gns_kurs_gbp": 2778.14,
@@ -8316,15 +8334,15 @@
     }
   ],
   "kurs": {
-    "price": 3495.0,
-    "prev_close": 3432.0,
-    "change": 63.0,
-    "change_pct": 1.84,
+    "price": 3559.0,
+    "prev_close": 3495.0,
+    "change": 64.0,
+    "change_pct": 1.83,
     "currency": "GBp",
-    "timestamp": "2026-11-28T00:37:14+00:00Z"
+    "timestamp": "2026-12-01T07:49:36+00:00Z"
   },
   "meta": {
-    "last_updated": "2026-11-28 00:37 UTC",
+    "last_updated": "2026-12-01 07:49 UTC",
     "data_kilde": "Investegate RNS (primary), Yahoo Finance (price)",
     "parse_failures": []
   },
