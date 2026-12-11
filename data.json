@@ -8334,15 +8334,15 @@
     }
   ],
   "kurs": {
-    "price": 3519.0,
-    "prev_close": 3600.0,
-    "change": -81.0,
-    "change_pct": -2.25,
+    "price": 3545.0,
+    "prev_close": 3552.0,
+    "change": -7.0,
+    "change_pct": -0.2,
     "currency": "GBp",
-    "timestamp": "2026-12-10T07:01:59+00:00Z"
+    "timestamp": "2026-12-11T08:36:42+00:00Z"
   },
   "meta": {
-    "last_updated": "2026-12-10 07:02 UTC",
+    "last_updated": "2026-12-11 08:36 UTC",
     "data_kilde": "Investegate RNS (primary), Yahoo Finance (price)",
     "parse_failures": []
   },
